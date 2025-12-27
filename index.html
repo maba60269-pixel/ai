@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hackathon Digital Communication & AI 2025</title>
+
+  <!-- Police Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- Styles séparés -->
+  <link rel="stylesheet" href="style1.css">
+
+  <!-- Meta pour partage / SEO basique -->
+  <meta name="description" content="Hackathon Digital Communication & AI 2025 — Créez des solutions IA pour la communication digitale. Inscrivez-vous !">
+</head>
+<body>
+  <!-- En-tête / navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero" aria-label="Hackathon Digital Communication & AI 2025">HDAI 2025</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#tools">Outils</a></li>
+          <li><a href="#programme">Programme</a></li>
+          <li><a href="#inscription" class="cta">Participer</a></li>
+        </ul>
+      </nav>
+
+      <!-- Bouton mobile -->
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Menu mobile (réutilise les liens) -->
+    <!-- <div id="mobileMenu" class="mobile-menu" hidden>
+      <a href="#about">À propos</a>
+      <a href="#tools">Outils</a>
+      <a href="#programme">Programme</a>
+      <a href="#inscription" class="cta">Participer</a>
+    </div> -->
+  </header>
+
+  <!-- Section Hero -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title">Hackathon Digital Communication & AI 2025</h1>
+      <p class="hero-sub">Imaginer, prototyper et présenter des expériences IA pour la communication de demain.</p>
+      <div class="hero-ctas">
+        <a href="#inscription" class="btn btn-primary">Participer</a>
+        <a href="#programme" class="btn btn-outline">Voir le programme</a>
+      </div>
+    </div>
+    <div class="hero-bg-blobs" aria-hidden="true"></div>
+  </section>
+
+  <main>
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>À propos</h2>
+        <p>
+          Le Hackathon Digital Communication & AI 2025 réunit des développeurs, designers, communicants et product managers pour créer des prototypes innovants.
+          Thème : utiliser l'intelligence artificielle pour réinventer la communication digitale (contenu, visuel, automation, analytics).
+        </p>
+        <p>
+          Durée : 48 heures. Format hybride (présentiel & remote). Challenge, mentorat et jury avec prix pour les meilleurs projets.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section id="tools" class="section tools ai-tools">
+      <div class="container">
+        <h2>Outils AI recommandés</h2>
+        <p class="muted">Exemples d'outils que vous pouvez utiliser pendant le hackathon :</p>
+
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon">🤖</div>
+            <div class="tool-content">
+              <h3>ChatGPT</h3>
+              <p class="tool-desc">Génération de texte, prompts et prototypage conversationnel.</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon">🎨</div>
+            <div class="tool-content">
+              <h3>Midjourney / Stable Diffusion</h3>
+              <p class="tool-desc">Création d'images pour visuels, assets et moodboards.</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon">🖌️</div>
+            <div class="tool-content">
+              <h3>Canva AI</h3>
+              <p class="tool-desc">Mockups, templates et génération assistée de visuels.</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon">📊</div>
+            <div class="tool-content">
+              <h3>Outils Analytics & AutoML</h3>
+              <p class="tool-desc">Analyse de données, segmentation et modèles prédictifs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programme -->
+    <section id="programme" class="section programme">
+      <div class="container">
+        <h2>Programme</h2>
+        <ol class="timeline">
+          <li>
+            <h3>Jour 0 — Kickoff</h3>
+            <p>Présentation des challenges, constitution des équipes et pitchs éclair.</p>
+          </li>
+          <li>
+            <h3>Jour 1 — Développement</h3>
+            <p>Ateliers techniques et mentorship. Prototypage rapide et tests utilisateurs.</p>
+          </li>
+          <li>
+            <h3>Jour 2 — Finalisation</h3>
+            <p>Itération, préparation des démos et soumission finale.</p>
+          </li>
+          <li>
+            <h3>Soirée finale — Pitchs & Prix</h3>
+            <p>Présentation devant le jury, retours et remises des prix.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Inscription -->
+    <section id="inscription" class="section inscription">
+      <div class="container">
+        <h2>Inscription</h2>
+        <p class="muted">Remplissez le formulaire ci-dessous pour vous inscrire (formulaire factice — pas d'envoi réel).</p>
+
+        <form id="signupForm" class="signup-form" novalidate>
+          <div class="form-row">
+            <label for="name">Nom complet</label>
+            <input id="name" name="name" type="text" required placeholder="Ex : Marie Dubois">
+            <small class="field-error" id="error-name" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" name="email" type="email" required placeholder="mail@exemple.com">
+            <small class="field-error" id="error-email" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="team">Nom de l'équipe (optionnel)</label>
+            <input id="team" name="team" type="text" placeholder="Equipe Créative">
+          </div>
+
+          <div class="form-row actions">
+            <button type="submit" class="btn btn-primary">S'inscrire (factice)</button>
+            <button type="button" id="resetBtn" class="btn btn-outline">Réinitialiser</button>
+          </div>
+        </form>
+
+        <!-- Zone de confirmation (affichée par JS) -->
+        <div id="confirmation" class="confirmation" role="status" aria-live="polite" hidden>
+          <h3>Inscription reçue (factice)</h3>
+          <p>Merci ! Votre inscription a bien été enregistrée localement. Vous recevrez une confirmation dans l'interface (simulation).</p>
+          <button id="closeConfirmation" class="btn">Fermer</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <strong>Contact</strong>
+        <p>Email : <a href="mailto:contact@hdai2025.org">contact@hdai2025.org</a></p>
+        <p>Téléphone : <a href="tel:+33123456789">+33 1 23 45 67 89</a></p>
+      </div>
+
+      <div class="footer-col">
+        <strong>Réseaux</strong>
+        <p>
+          <a href="#" aria-label="Twitter">Twitter</a> ·
+          <a href="#" aria-label="LinkedIn">LinkedIn</a> ·
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <strong>Feedback & Support</strong>
+        <p>
+          <a href="#" id="reportIssue" aria-label="Report an issue or leave feedback">Report an Issue</a> ·
+          <a href="mailto:support@hdai2025.org?subject=Feedback%20-%20Hackathon%202025" aria-label="Send feedback by email">Send Feedback</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <strong>Crédits</strong>
+        <p>Hackathon Digital Communication & AI — 2025</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 HDAI. All rights reserved. | Made with <span style="color: var(--neon-2);">Maryem Nasri - Malak Bouanziden - Nouha Aguezzar</span></p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="main.js" defer></script>
+</body>
+</html>
